@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #17351f; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(circle at 18% 8%, #3f7a45 0, transparent 34%),
+    radial-gradient(circle at 86% 92%, #28543a 0, transparent 38%),
+    #17351f;
+}
+#stage { line-height: 0; box-shadow: 0 24px 70px rgba(0,0,0,.55); border-radius: 18px; overflow: hidden; }
+canvas { width: min(100vw, calc(100vh * 16 / 9)); height: auto; display: block; cursor: pointer; }
